@@ -2,6 +2,7 @@
 
 ```json
 {
+public string? Icon { get; set; }
   "id": "62a3f587102e921da1253d32",
   "name": "House Down Payment",
   "targetAmount": 100000,
